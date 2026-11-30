@@ -1,1 +1,1 @@
-- [Feature branch workflow](feature-branch-workflow.md) — keep project changes off `main` and use the designated feature branch.
+- [Feature branch workflow](feature-branch-workflow.md) — use `feature/restart-project`; never inspect or change `main`.
